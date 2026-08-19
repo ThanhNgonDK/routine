@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lịch sinh hoạt hằng ngày</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">MY DAILY RHYTHM ✦</p>
+        <h1>Lịch sinh hoạt hằng ngày</h1>
+        <p class="subtitle">Lên lịch nhẹ nhàng cho một tuần thật gọn gàng 🌿</p>
+      </div>
+      <div class="actions">
+        <button id="saveBtn" class="btn primary">Lưu lịch</button>
+        <button id="resetBtn" class="btn ghost">Reset</button>
+      </div>
+    </header>
+
+    <section class="schedule-card">
+      <div class="table-wrap">
+        <table id="schedule">
+          <thead>
+            <tr>
+              <th class="time-head">Giờ</th>
+              <th>Monday</th>
+              <th>Tuesday</th>
+              <th>Wednesday</th>
+              <th>Thursday</th>
+              <th>Friday</th>
+              <th>Saturday</th>
+            </tr>
+          </thead>
+          <tbody id="scheduleBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <p id="status" class="status">Chưa có thay đổi nào được lưu.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
